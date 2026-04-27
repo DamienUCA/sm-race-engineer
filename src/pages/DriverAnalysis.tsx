@@ -1,0 +1,3 @@
+export default function DriverAnalysis() {
+  return <><div className="header"><div><h1 className="h1">Analyse pilotes</h1><div className="muted">Rythme, régularité, secteurs, conso, pneus, lift et rapport automatique.</div></div></div><div className="grid grid-3"><div className="card"><h2>Points forts</h2><p className="muted">À connecter aux sessions importées.</p></div><div className="card"><h2>Axes d’amélioration</h2><p className="muted">Analyse automatique par pilote.</p></div><div className="card"><h2>Points critiques</h2><p className="muted">Track limits, delta chrono, conso élevée.</p></div></div></>;
+}
